@@ -9,23 +9,27 @@ Welcome to the BAE305-SP25-Pinball wiki!
 ## Materials
 
 ### Outer Frame
-* Steel
+* Steel Sheets
 * Spray paint
 * TIG wielding supplies
 * Angle grinder
 
 ### Main Board
-* Arduino Nano
+* 1x Arduino Nano
 * 22AWG wires, various colors
 * Soldering iron
 * Solder
+* 1x 12V to 5V DC-DC Buck Converter
+* 2x TIP31 Transistors
+* 2x Diodes (>2A Rating)
+* 1x Arduino Nano Terminal Adapter
 
 ### Flippers
 * 2x Solenoid
 * 2x 12mm Momentary Switch
 
 ### Board obstacles
-* Analog line sensor (add part number)
+* 5x Analog line sensor ([SEN-11769](https://www.sparkfun.com/sparkfun-redbot-sensor-line-follower.html))
 * 3D Printer
 * PLA filament
 * Acrylic paint and paintbrush
