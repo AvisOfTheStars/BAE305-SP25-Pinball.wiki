@@ -98,6 +98,8 @@ Obstacles and the scoreboard housing were fabricated using a 3D printer with PLA
 
 _**Figure 1:** Our full wiring schematic is as follows. Components like the power supply or line sensors are simplified to their inputs and outputs as regarding the Arduino._
 
+For the wiring part of our project, we decided to make the schematic on EasyEDA and draw it with regards to the Arduino Nano. This way, it is straightforward to see where each component should be wired. This also makes diagnosing problems with the integration of the system easier to pinpoint.
+
 ### Code (???)
 
 # Testing Description
