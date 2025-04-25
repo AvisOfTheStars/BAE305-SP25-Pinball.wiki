@@ -90,6 +90,14 @@ A 16x2 LCD display (HD44780-compatible) is used to display the score and lives. 
 ### Fabrication and Enclosure
 Obstacles and the scoreboard housing were fabricated using a 3D printer with PLA and PETG filament. The top glass was made using an acrylic sheet and laser cut to fit the frame.
 
+## Additional Resources
+
+### Full Wiring Schematic
+
+![](https://github.com/AvisOfTheStars/BAE305-SP25-Pinball/blob/ed3d7ba0979aca78b3c80efc03306ad2f4c2cc1e/Full%20Wiring%20Schematic.png)
+
+_**Figure 1:** Our full wiring schematic is as follows. Components like the power supply or line sensors are simplified to their inputs and outputs as regarding the Arduino._
+
 # Testing Description
 
 # Design Decision Discussion
