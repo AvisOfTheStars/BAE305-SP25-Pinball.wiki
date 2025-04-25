@@ -11,19 +11,18 @@ Welcome to the BAE305-SP25-Pinball wiki!
 ### Outer Frame
 * Steel
 * Spray paint
-* TIG wielding supplies?
+* TIG wielding supplies
 * Angle grinder
 
-### Processor
+### Main Board
 * Arduino Nano
-* X amount of wires
-* X wires with female connectors
+* 22AWG wires, various colors
 * Soldering iron
 * Solder
 
 ### Flippers
-* Solenoid
-* Button
+* 2x Solenoid
+* 2x 12mm Momentary Switch
 
 ### Board obstacles
 * Analog line sensor (add part number)
@@ -32,9 +31,10 @@ Welcome to the BAE305-SP25-Pinball wiki!
 * Acrylic paint and paintbrush
 
 ### Scoreboard
-* LCD display (add part number)
+* 1x LCD display (HD44780 standard controls)
 * 3D printed housing
-* Piezo buzzer
+* 1x 12mm Momentary Switch reset button
+* 1x Piezo buzzer
 
 # Design Description
 
