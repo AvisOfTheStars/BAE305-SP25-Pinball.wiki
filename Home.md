@@ -98,6 +98,8 @@ Obstacles and the scoreboard housing were fabricated using a 3D printer with PLA
 
 _**Figure 1:** Our full wiring schematic is as follows. Components like the power supply or line sensors are simplified to their inputs and outputs as regarding the Arduino._
 
+### Code (???)
+
 # Testing Description
 
 # Design Decision Discussion
