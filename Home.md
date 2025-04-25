@@ -8,7 +8,25 @@ Welcome to the BAE305-SP25-Pinball wiki!
 
 ## Materials
 
-### Approximate Bill of Materials
+### Approximate Bill of Materials w/ Links
+
+| Part                          | Quantity | Price per Order | Purchase Link |
+|-------------------------------|----------|------------------|----------------|
+| Arduino Nano                  | 1x       | $2.76           | [AliExpress](https://www.aliexpress.com/item/3256806880365712.html) |
+| 10pc 12V→5V Buck Converters   | 1x       | $3.69           | [AliExpress](https://www.aliexpress.com/item/3256806041034057.html) |
+| 10pc TIP31 Transistors        | 1x       | $2.19           | [AliExpress](https://www.aliexpress.com/ssr/300000512/BundleDeals2?productIds=1005006003833419:12000035337625337) |
+| 10pc Diodes (>2A Rating)      | 1x       | $0.91           | [AliExpress](https://www.aliexpress.com/item/3256801365779334.html) |
+| Arduino Nano Terminal Adapter| 1x       | $1.41           | [AliExpress](https://www.aliexpress.com/item/3256806287053970.html) |
+| 10pc DC Power Jack Socket     | 1x       | $0.92           | [AliExpress](https://www.aliexpress.com/item/2255801020080942.html) |
+| 12V, 120V, 5A DC Power Supply | 1x       | $7.29           | [AliExpress](https://www.aliexpress.com/item/3256805577151044.html) |
+| 12V 40mmx40mm Cooling Fan     | 1x       | $2.08           | [AliExpress](https://www.aliexpress.com/item/3256806226799133.html) |
+| Solenoid (Baomain)            | 2x       | $7.49           | [Amazon](https://www.amazon.com/dp/B01K41EZAU) |
+| 12mm Momentary Switch         | 2x       | $0.75           | [SparkFun](https://www.sparkfun.com/momentary-pushbutton-switch-12mm-square.html) |
+| Analog Line Sensor            | 5x       | $3.95           | [SparkFun](https://www.sparkfun.com/sparkfun-redbot-sensor-line-follower.html) |
+| LCD Display (HD44780)         | 1x       | $22.95          | [SparkFun](https://www.sparkfun.com/sparkfun-basic-16x2-character-lcd-white-on-black-5v-with-headers.html) |
+| Piezo Buzzer                  | 1x       | $2.50           | [SparkFun](https://www.sparkfun.com/mini-speaker-pc-mount-12mm-2-048khz.html) |
+
+---
 
 ### Outer Frame
 * Steel Sheets
@@ -34,7 +52,7 @@ Welcome to the BAE305-SP25-Pinball wiki!
 * 2x 12mm Momentary Switch, $0.75 ([COM-09190 from Sparkfun](https://www.sparkfun.com/momentary-pushbutton-switch-12mm-square.html))
 
 ### Board obstacles
-* 5x Analog line sensor, $3.95([SEN-11769 from Sparkfun](https://www.sparkfun.com/sparkfun-redbot-sensor-line-follower.html))
+* 5x Analog line sensor, $3.95 ([SEN-11769 from Sparkfun](https://www.sparkfun.com/sparkfun-redbot-sensor-line-follower.html))
 * 3D Printer
 * PLA filament
 * Acrylic paint and paintbrush
