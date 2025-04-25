@@ -10,8 +10,6 @@ Welcome to the BAE305-SP25-Pinball wiki!
 
 ### Approximate Bill of Materials w/ Links
 
-### Approximate Bill of Materials w/ Links
-
 | Part                          | Quantity | Price per Order | Purchase Link |
 |-------------------------------|----------|------------------|----------------|
 | Arduino Nano                  | 1x       | $2.76           | [AliExpress](https://www.aliexpress.com/item/3256806880365712.html) |
