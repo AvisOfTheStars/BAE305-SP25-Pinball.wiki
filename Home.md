@@ -17,16 +17,17 @@ Welcome to the BAE305-SP25-Pinball wiki!
 * Angle grinder
 
 ### Main Board
-* 1x Arduino Nano
+* 1x Arduino Nano, $2.76 ([Aliexpress](https://www.aliexpress.com/item/3256806880365712.html?spm=a2g0o.order_detail.order_detail_item.5.5037f19cWlZxUH))
 * 22AWG wires, various colors
 * Soldering iron
 * Solder
 * 1x 12V to 5V DC-DC Buck Converter ([Aliexpress](https://www.aliexpress.com/item/3256806041034057.html?spm=a2g0o.order_list.order_list_main.71.18301802Dvh7V2))
-* 2x TIP31 Transistors
-* 2x Diodes (>2A Rating)
-* 1x Arduino Nano Terminal Adapter ([Aliexpress](https://www.aliexpress.com/item/3256806287053970.html?spm=a2g0o.order_list.order_list_main.5.18301802Dvh7V2))
-* 1x DC Power Jack Socket, $0.92 ([Aliexpress](https://www.aliexpress.com/item/2255801020080942.html?spm=a2g0o.order_list.order_list_main.41.18301802Dvh7V2))
+* 1x 10pc TIP31 Transistors, $2.19 ([Aliexpress](https://www.aliexpress.com/ssr/300000512/BundleDeals2?spm=a2g0o.productlist.main.3.583246d1SWqy0Q&productIds=1005006003833419:12000035337625337&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A))
+* 1x 10pc Diodes (>2A Rating), $0.91 ([Aliexpress](https://www.aliexpress.com/item/3256801365779334.html?spm=a2g0o.order_list.order_list_main.23.18301802Dvh7V2))
+* 1x Arduino Nano Terminal Adapter, $1.41 ([Aliexpress](https://www.aliexpress.com/item/3256806287053970.html?spm=a2g0o.order_list.order_list_main.5.18301802Dvh7V2))
+* 1x 10pc DC Power Jack Socket, $0.92 ([Aliexpress](https://www.aliexpress.com/item/2255801020080942.html?spm=a2g0o.order_list.order_list_main.41.18301802Dvh7V2))
 * 1x 12V, 120V, 5A DC Power Supply $7.29 ([Aliexpress](https://www.aliexpress.com/item/3256805577151044.html?spm=a2g0o.order_list.order_list_main.29.18301802Dvh7V2))
+* 1x 12V 40mmx40mm Cooling Fan, $2.08 ([Aliexpress](https://www.aliexpress.com/item/3256806226799133.html?spm=a2g0o.order_list.order_list_main.35.18301802Dvh7V2))
 
 ### Flippers
 * 2x Solenoid, $7.49 ([Amazon](https://www.amazon.com/Baomain-Solenoid-Electromagnet-JF-0530B-PushPull/dp/B01K41EZAU?crid=3V862GJTXIGOC&dib=eyJ2IjoiMSJ9.PhWsRJuGcqDXdnf3y8mReZX4OzFpVJ3_mN0UpAVy8ZS-jNmjJ5wvMSO84XtREGn7ZDcKxiitaeowovePXOw1c7ySwQ2W9MacKjCUlaEhgvSs4n7roRIeSUHxlwxFgTHl8icV99bxXnj7xIqxdhNEiNYN_djadGVeTW4x5wyNpG5SU6N7doWqhPnd3-XVe3mkqptmC5JyCekhmyCq-GMMH0W4HlDzU1RgZteh3mdhJbE.-ebBTXS2XjM2xYGlG6pJK-TXOX62ojhBnXoEjbNNl1o&dib_tag=se&keywords=baomain+solenoid&qid=1745600158&sprefix=baomain+solenoi%2Caps%2C93&sr=8-1))
