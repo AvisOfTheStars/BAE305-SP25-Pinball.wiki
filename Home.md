@@ -5,6 +5,9 @@ Welcome to the BAE305-SP25-Pinball wiki!
 * 25 April 2025
 
 # Summary
+For our BAE 305 final project, our group designed and built a functional pinball machine that delivers an arcade-style game experience through the integration of mechanical design, electronics, and programming. A key feature is its Arduino-controlled scoring system, which provides real-time visual feedback via LEDs and an LCD displaying scores and animations. The machine also includes interactive elements such as sensors that detect ball hits, sound effects, and animated score tracking. Players score points by skillfully using the ramps to reach strategically positioned targets on the playfield.
+
+The machine's structure features a durable and accurate steel base, precisely cut using a waterjet. To enable custom design and seamless integration, components like the ramps, ball goals, and decorative elements were 3D printed. Our build process followed a staged approach: constructing the frame, assembling the electronic components, and programming the system. By implementing Scrum principles with weekly goals and consistent team communication, we effectively managed our workflow, promoting organization and efficiency. This project not only allowed us to delve into creative mechanical design and coding but also underscored the significance of collaboration and planning in engineering.
 
 ## Materials
 
