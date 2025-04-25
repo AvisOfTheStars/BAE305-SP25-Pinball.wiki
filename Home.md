@@ -94,6 +94,22 @@ Obstacles and the scoreboard housing were fabricated using a 3D printer with PLA
 
 # Design Decision Discussion
 
+## Overview
+
+Our design focused on simplicity, modularity, and accessibility to allow room for adapting or altering for future iterations. These decisions were made to balance the cost, integration, and life-time of parts. We prioritized parts that are easy to source and code for quick integration.
+
+### Microcontroller
+We selected the Arduino Nano due to its affordability, small form-factor, easy programming, large library database, and IO port selection. Its small footprint allowed us to integrate it into a small area and the terminal adapter board simplified wiring and testing. We also considered using ESP 32 and STM 32 boards, but they are harder to integrate and more powerful and expensive than needed. Overall, the Arduino Nano provided sufficient I/O and performance.
+
+### Power
+The 12V 5A power supply was chosen to meet the current and wattage demands of solenoids and other components. We also included some overhead for leeway in case of future additions or more powerful component requirements. Then, we used buck converters to provide a 5V source for sensitive electronics and Arduino powering. This power design allows us to bypass using the Arduino's power regulator to lower heat production, and also keeps our solenoids using a different power rail for higher force capability.
+
+### Flippers 
+We selected 12V solenoids to deliver enough force for flipper movement and paired them with diodes to prevent back-EMF damage. Since the solenoids cannot be directly powered by our Arduino, we used TIP31 transistors to switch them on and off reliably. With approximately 50 gain, we can use a low output current from the Arduino to reduce wear.
+
+### Fabrication
+We utilized 3D printing, plasma cutting, and laser cutting to produce our custom parts and enclosures with close tolerances. All printable designs were created to be modular and easily replaceable. The decision to use steel for the frame rather than wood or plastic was for both aesthetics, high stability, and easy mounting. The acrylic top sheet serves as a dust cover and viewing window without the fragility of glass. 
+
 # Test Results Discussion
 
 # Testing Results
