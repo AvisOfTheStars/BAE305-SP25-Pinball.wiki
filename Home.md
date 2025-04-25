@@ -21,7 +21,7 @@ Welcome to the BAE305-SP25-Pinball wiki!
 * 22AWG wires, various colors
 * Soldering iron
 * Solder
-* 1x 12V to 5V DC-DC Buck Converter ([Aliexpress](https://www.aliexpress.com/item/3256806041034057.html?spm=a2g0o.order_list.order_list_main.71.18301802Dvh7V2))
+* 1x 10pc 12V to 5V DC-DC Buck Converter, $3.69 ([Aliexpress](https://www.aliexpress.com/item/3256806041034057.html?spm=a2g0o.order_list.order_list_main.71.18301802Dvh7V2))
 * 1x 10pc TIP31 Transistors, $2.19 ([Aliexpress](https://www.aliexpress.com/ssr/300000512/BundleDeals2?spm=a2g0o.productlist.main.3.583246d1SWqy0Q&productIds=1005006003833419:12000035337625337&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A))
 * 1x 10pc Diodes (>2A Rating), $0.91 ([Aliexpress](https://www.aliexpress.com/item/3256801365779334.html?spm=a2g0o.order_list.order_list_main.23.18301802Dvh7V2))
 * 1x Arduino Nano Terminal Adapter, $1.41 ([Aliexpress](https://www.aliexpress.com/item/3256806287053970.html?spm=a2g0o.order_list.order_list_main.5.18301802Dvh7V2))
@@ -34,13 +34,14 @@ Welcome to the BAE305-SP25-Pinball wiki!
 * 2x 12mm Momentary Switch
 
 ### Board obstacles
-* 5x Analog line sensor ([SEN-11769 from Sparkfun](https://www.sparkfun.com/sparkfun-redbot-sensor-line-follower.html))
+* 5x Analog line sensor, $3.95([SEN-11769 from Sparkfun](https://www.sparkfun.com/sparkfun-redbot-sensor-line-follower.html))
 * 3D Printer
 * PLA filament
 * Acrylic paint and paintbrush
 
 ### Scoreboard
-* 1x LCD display (HD44780 standard controls)
+* 1x LCD display $22.95 (HD44780 standard controls) ([LCD-18160
+ from Sparkfun](https://www.sparkfun.com/sparkfun-basic-16x2-character-lcd-white-on-black-5v-with-headers.html))
 * 3D printed housing
 * 1x 12mm Momentary Switch reset button
 * 1x Piezo buzzer
