@@ -8,10 +8,12 @@ Welcome to the BAE305-SP25-Pinball wiki!
 
 ## Materials
 
-# Assembly Procedure
+# Design Description
 
-# Testing Procedure
+# Testing Description
 
-# Discussion
+# Design Decision Discussion
 
-# Results
+# Test Results Discussion
+
+# Testing Results
