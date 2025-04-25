@@ -85,7 +85,10 @@ Our flippers are controlled using 12V solenoids which are actuated through TIP31
 The main field includes 3D-printed obstacle structures. The score and lives are monitored using analog line-following sensors positioned at precise locations for the ball passing through. These sensors then interface with the Arduino through analog pins.
 
 ### Scoreboard and Feedback
-A 16x2 LCD display (HD44780-compatible) is used to display the score and lives. This is also driven by the Arduino. In addition, a piezo buzzer provides auditory feedback for events like scoring.
+A 16x2 LCD display (HD44780-compatible) is used to display the score and lives. This is also driven by the Arduino. In addition, a piezo buzzer provides auditory feedback for events like scoring. In addition, a reset button will clear the scoreboard and replenish lives.
+
+### Fabrication and Enclosure
+Obstacles and the scoreboard housing were fabricated using a 3D printer with PLA and PETG filament. The top glass was made using an acrylic sheet and laser cut to fit the frame.
 
 # Testing Description
 
