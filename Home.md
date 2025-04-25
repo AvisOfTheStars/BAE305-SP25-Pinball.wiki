@@ -56,8 +56,8 @@ Welcome to the BAE305-SP25-Pinball wiki!
 ### Board obstacles
 * 5x Analog line sensor, $3.95 ([SEN-11769 from Sparkfun](https://www.sparkfun.com/sparkfun-redbot-sensor-line-follower.html))
 * 3D Printer
-* 1x 1kg PLA Filament $19.99 ([Jade White PLA from Bambu Lab](https://us.store.bambulab.com/products/pla-basic-filament?variant=564681938135969792))
-* 1x 1kg PETG-HF Filament $19.99 ([White PETG-HF from Bambu Lab](https://us.store.bambulab.com/products/petg-hf))
+* 1x 1kg PLA Filament, $19.99 ([Jade White PLA from Bambu Lab](https://us.store.bambulab.com/products/pla-basic-filament?variant=564681938135969792))
+* 1x 1kg PETG-HF Filament, $19.99 ([White PETG-HF from Bambu Lab](https://us.store.bambulab.com/products/petg-hf))
 * Acrylic paint and paintbrush
 
 ### Scoreboard
