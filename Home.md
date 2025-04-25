@@ -69,6 +69,24 @@ Welcome to the BAE305-SP25-Pinball wiki!
 
 # Design Description
 
+## Overview
+
+Our pinball machine was designed to be an open-source, modular system. The goal is to use affordable electrical components and integrate them with one main controller. In addition, we relied heavily on our team's fabrication skills to create a robust frame with custom 3d printed and painted parts.
+
+### Frame and Construction
+The outer frame of the pinball machine was constructed using a water jet to cut steel sheets. These sections were then welded joined using TIG welding and finished with an angle grinder. The final frame provides a rigid body for mounting electronics, flippers, and obstacles.
+
+### Electronics
+The main microcontroller is an Arduino Nano. The nano is mounted to a terminal expansion board for ease of wiring and component testing. Our power is supplied by a 12V, 5A, DC power supply. The power is then regulated to 5V with a buck converters to power the Arduino, sensors, and sensitive electronics.
+
+Our flippers are controlled using 12V solenoids which are actuated through TIP31 NPN transistors with diodes across the solenoids to protect against back EMF. Momentary buttons with 3d printed cases are on each side of the machine serve as flipper inputs. This system also includes a small cooling fan to dissipate heat generated, especially through high-current components.
+
+### Sensors and Obstacles
+The main field includes 3D-printed obstacle structures. The score and lives are monitored using analog line-following sensors positioned at precise locations for the ball passing through. These sensors then interface with the Arduino through analog pins.
+
+### Scoreboard and Feedback
+A 16x2 LCD display (HD44780-compatible) is used to display the score and game status, driven by the Arduino using standard LiquidCrystal libraries. A piezo buzzer provides auditory feedback for events like scoring or game start.
+
 # Testing Description
 
 # Design Decision Discussion
