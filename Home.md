@@ -26,6 +26,7 @@ Welcome to the BAE305-SP25-Pinball wiki!
 * 2x Diodes (>2A Rating)
 * 1x Arduino Nano Terminal Adapter ([Aliexpress](https://www.aliexpress.com/item/3256806287053970.html?spm=a2g0o.order_list.order_list_main.5.18301802Dvh7V2))
 * 1x DC Power Jack Socket, $0.92 ([Aliexpress](https://www.aliexpress.com/item/2255801020080942.html?spm=a2g0o.order_list.order_list_main.41.18301802Dvh7V2))
+* 1x 12V, 120V, 5A DC Power Supply $7.29 ([Aliexpress](https://www.aliexpress.com/item/3256805577151044.html?spm=a2g0o.order_list.order_list_main.29.18301802Dvh7V2))
 
 ### Flippers
 * 2x Solenoid
