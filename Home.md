@@ -29,7 +29,7 @@ Welcome to the BAE305-SP25-Pinball wiki!
 * 1x 12V, 120V, 5A DC Power Supply $7.29 ([Aliexpress](https://www.aliexpress.com/item/3256805577151044.html?spm=a2g0o.order_list.order_list_main.29.18301802Dvh7V2))
 
 ### Flippers
-* 2x Solenoid
+* 2x Solenoid, $7.49 ([Amazon](https://www.amazon.com/Baomain-Solenoid-Electromagnet-JF-0530B-PushPull/dp/B01K41EZAU?crid=3V862GJTXIGOC&dib=eyJ2IjoiMSJ9.PhWsRJuGcqDXdnf3y8mReZX4OzFpVJ3_mN0UpAVy8ZS-jNmjJ5wvMSO84XtREGn7ZDcKxiitaeowovePXOw1c7ySwQ2W9MacKjCUlaEhgvSs4n7roRIeSUHxlwxFgTHl8icV99bxXnj7xIqxdhNEiNYN_djadGVeTW4x5wyNpG5SU6N7doWqhPnd3-XVe3mkqptmC5JyCekhmyCq-GMMH0W4HlDzU1RgZteh3mdhJbE.-ebBTXS2XjM2xYGlG6pJK-TXOX62ojhBnXoEjbNNl1o&dib_tag=se&keywords=baomain+solenoid&qid=1745600158&sprefix=baomain+solenoi%2Caps%2C93&sr=8-1))
 * 2x 12mm Momentary Switch
 
 ### Board obstacles
