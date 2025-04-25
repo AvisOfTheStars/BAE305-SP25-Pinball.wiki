@@ -25,7 +25,7 @@ Welcome to the BAE305-SP25-Pinball wiki!
 | Analog Line Sensor            | 5x       | $3.95           | [SparkFun](https://www.sparkfun.com/sparkfun-redbot-sensor-line-follower.html) |
 | LCD Display (HD44780)         | 1x       | $22.95          | [SparkFun](https://www.sparkfun.com/sparkfun-basic-16x2-character-lcd-white-on-black-5v-with-headers.html) |
 | Piezo Buzzer                  | 1x       | $2.50           | [SparkFun](https://www.sparkfun.com/mini-speaker-pc-mount-12mm-2-048khz.html) |
-
+| _**TOTAL**_                  |        | $59.44           |  |
 ---
 
 ### Outer Frame
