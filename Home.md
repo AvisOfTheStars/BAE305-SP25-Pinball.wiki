@@ -26,7 +26,8 @@ Welcome to the BAE305-SP25-Pinball wiki!
 | LCD Display (HD44780)         | 1x       | $22.95          | [SparkFun](https://www.sparkfun.com/sparkfun-basic-16x2-character-lcd-white-on-black-5v-with-headers.html) |
 | Piezo Buzzer                  | 1x       | $2.50           | [SparkFun](https://www.sparkfun.com/mini-speaker-pc-mount-12mm-2-048khz.html) |
 | PLA Filament Spool (1kg)      | 1x       | $19.99          | [Bambu Lab](https://us.store.bambulab.com/products/pla-basic-filament?variant=564681938135969792) |
-| **TOTAL**                     |          | **$80.68**       |                |
+| PETG-HF Filament Spool (1kg)      | 1x       | $19.99          | [Bambu Lab](https://us.store.bambulab.com/products/petg-hf) |
+| **TOTAL**                     |          | **$100.67**       |                |
 
 
 ### Outer Frame
@@ -56,6 +57,7 @@ Welcome to the BAE305-SP25-Pinball wiki!
 * 5x Analog line sensor, $3.95 ([SEN-11769 from Sparkfun](https://www.sparkfun.com/sparkfun-redbot-sensor-line-follower.html))
 * 3D Printer
 * 1x 1kg PLA Filament $19.99 ([Jade White PLA from Bambu Lab](https://us.store.bambulab.com/products/pla-basic-filament?variant=564681938135969792))
+* 1x 1kg PETG-HF Filament $19.99 ([White PETG-HF from Bambu Lab](https://us.store.bambulab.com/products/petg-hf))
 * Acrylic paint and paintbrush
 
 ### Scoreboard
