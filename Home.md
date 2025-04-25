@@ -31,7 +31,7 @@ Welcome to the BAE305-SP25-Pinball wiki!
 
 ### Flippers
 * 2x Solenoid, $7.49 ([Amazon](https://www.amazon.com/Baomain-Solenoid-Electromagnet-JF-0530B-PushPull/dp/B01K41EZAU?crid=3V862GJTXIGOC&dib=eyJ2IjoiMSJ9.PhWsRJuGcqDXdnf3y8mReZX4OzFpVJ3_mN0UpAVy8ZS-jNmjJ5wvMSO84XtREGn7ZDcKxiitaeowovePXOw1c7ySwQ2W9MacKjCUlaEhgvSs4n7roRIeSUHxlwxFgTHl8icV99bxXnj7xIqxdhNEiNYN_djadGVeTW4x5wyNpG5SU6N7doWqhPnd3-XVe3mkqptmC5JyCekhmyCq-GMMH0W4HlDzU1RgZteh3mdhJbE.-ebBTXS2XjM2xYGlG6pJK-TXOX62ojhBnXoEjbNNl1o&dib_tag=se&keywords=baomain+solenoid&qid=1745600158&sprefix=baomain+solenoi%2Caps%2C93&sr=8-1))
-* 2x 12mm Momentary Switch
+* 2x 12mm Momentary Switch, $0.75 ([COM-09190 from Sparkfun](https://www.sparkfun.com/momentary-pushbutton-switch-12mm-square.html))
 
 ### Board obstacles
 * 5x Analog line sensor, $3.95([SEN-11769 from Sparkfun](https://www.sparkfun.com/sparkfun-redbot-sensor-line-follower.html))
@@ -43,7 +43,7 @@ Welcome to the BAE305-SP25-Pinball wiki!
 * 1x LCD display $22.95 (HD44780 standard controls) ([LCD-18160
  from Sparkfun](https://www.sparkfun.com/sparkfun-basic-16x2-character-lcd-white-on-black-5v-with-headers.html))
 * 3D printed housing
-* 1x 12mm Momentary Switch reset button
+* 1x 12mm Momentary Switch Reset Button, $0.75 ([COM-09190 from Sparkfun](https://www.sparkfun.com/momentary-pushbutton-switch-12mm-square.html))
 * 1x Piezo buzzer
 
 # Design Description
