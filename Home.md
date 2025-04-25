@@ -44,7 +44,7 @@ Welcome to the BAE305-SP25-Pinball wiki!
  from Sparkfun](https://www.sparkfun.com/sparkfun-basic-16x2-character-lcd-white-on-black-5v-with-headers.html))
 * 3D printed housing
 * 1x 12mm Momentary Switch Reset Button, $0.75 ([COM-09190 from Sparkfun](https://www.sparkfun.com/momentary-pushbutton-switch-12mm-square.html))
-* 1x Piezo buzzer
+* 1x Piezo buzzer, $2.50 ([COM-07950 from Sparkfun](https://www.sparkfun.com/mini-speaker-pc-mount-12mm-2-048khz.html))
 
 # Design Description
 
