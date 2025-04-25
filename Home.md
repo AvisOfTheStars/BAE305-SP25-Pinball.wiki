@@ -8,6 +8,8 @@ Welcome to the BAE305-SP25-Pinball wiki!
 
 ## Materials
 
+### Approximate Bill of Materials
+
 ### Outer Frame
 * Steel Sheets
 * Spray paint
