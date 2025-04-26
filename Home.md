@@ -127,4 +127,16 @@ We utilized 3D printing, plasma cutting, and laser cutting to produce our custom
 
 # Test Results Discussion
 
+## Overview
+
+We were able to test all of our components out individually during our open lab time in the weeks leading to the final project due date. While they were not completely integrated with the code and soldered permanently to the system, we verified that the components were functional on their own.
+
+### Solenoid
+
+After trial and error, we were able to find a working solenoid system. We used a TIP31 transistor and a 220ohm resistor hooked up to ~5V signal (providing approximately 20mA). Then we were able to achieve a high gain of ~50, leading to our solenoids functioning at roughly 1A and 12V. This is the ideal input for the specific solenoids that we are using to achieve high power and response time.
+
+### LCD
+
+The LCD screen was dialed in using a potentiometer to differentiate the backlight from the pixels. We also created code for displaying the user's score and lives. This works in tandem with our sensors to create an interactive experience.
+
 # Testing Results
