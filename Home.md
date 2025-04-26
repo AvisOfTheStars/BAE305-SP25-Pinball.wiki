@@ -137,6 +137,10 @@ After trial and error, we were able to find a working solenoid system. We used a
 
 ### LCD
 
-The LCD screen was dialed in using a potentiometer to differentiate the backlight from the pixels. We also created code for displaying the user's score and lives. This works in tandem with our sensors to create an interactive experience.
+The LCD screen was dialed in using a potentiometer to differentiate the backlight from the pixels. We also created code for displaying the user's score and lives. This works in tandem with our sensors to create an interactive experience. Overall, this was not a difficult component to test due to the high amount of support for this kind of display.
+
+### Line-Follower Sensors
+
+The Line-Follower Sensors were utilized as a backup instead of the ideal laser module systems. Since our laser modules never arrived, we pivoted to a different kind of sensor. This raised some new challenges as the line-follower modules have a small working distance. This meant we had to change our obstacles to funnel our pinball through a choke point to consistently and accurately be measured. Overall, our group was able to adapt well after some calibration and lots of iterative coding.
 
 # Testing Results
