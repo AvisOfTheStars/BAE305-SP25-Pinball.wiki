@@ -133,7 +133,7 @@ We were able to test all of our components out individually during our open lab 
 
 ### Solenoid
 
-After trial and error, we were able to find a working solenoid system. We used a TIP31 transistor and a 220ohm resistor hooked up to ~5V signal (providing approximately 20mA). Then we were able to achieve a high gain of ~50, leading to our solenoids functioning at roughly 1A and 12V. This is the ideal input for the specific solenoids that we are using to achieve high power and response time.
+After trial and error, we were able to find a working solenoid system. We used a TIP31 transistor and a 220ohm resistor hooked up to ~5V signal (providing approximately 20mA). Then we were able to achieve a high gain of ~50, leading to our solenoids functioning at roughly 1A and 12V. This is the ideal input for the specific solenoids that we are using to achieve high power and response time. This was a learning moment for the group as we misused a PNP transistor and ran too much current through it. While the loss of a resistor is negligible, it helps teach some fundamentals in project planning to prevent waste and safety concerns.
 
 ### LCD
 
