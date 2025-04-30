@@ -103,7 +103,96 @@ _**Figure 1:** Our full wiring schematic is as follows. Components like the powe
 
 For the wiring part of our project, we decided to make the schematic on EasyEDA and draw it with regards to the Arduino Nano. This way, it is straightforward to see where each component should be wired. This also makes diagnosing problems with the integration of the system easier to pinpoint.
 
-### Code (???)
+### Code
+
+The code for our project is written in C++ and compiled through the Arduino IDE. The full .ino file can be found in our GitHub repository [here](https://github.com/AvisOfTheStars/BAE305-SP25-Pinball/blob/main/FullCode/Test.ino).
+
+The timing of devices such as LEDs and piezo speakers are typically controlled with delays when writing code for an Arduino device. This, however, would render the pinball machine inoperable. A simplified flowchart representing this problem is shown below.  
+
+![](https://github.com/AvisOfTheStars/BAE305-SP25-Pinball/blob/main/PinballNonfunctionalCodeFlowchart.png)
+
+_Figure X. Simplified flowchart of non-functional code that uses delays to control audio-visual output._
+
+Following the flowchart to the bottom, it can be seen that any time a goal sensor is tripped the machine must wait for the speaker and the lights to finish celebrating the goal before the code can advance. This causes the machine to completely freeze whenever a goal is scored, locking the flippers in place for over a second and often allowing the ball to roll to the bottom of the machine and leave the playing field. Needless to say, this created an extremely unsatisfying playing experience for the user where every successful goal also meant losing the game. 
+
+To address this issue, our code utilizes a delta time system that coordinates the operation of multiple time-sensitive components without pausing. Instead of using delays, this system continuously monitors the current time and utilizes tracking variables to switch the state of components at the start and end of timed intervals. 
+
+To illustrate this, take the operation of a blinking LED as an example. With delays, the code would look similar to this:
+
+``` c++
+  // Flash an LED  
+  for (int i = 0; i < 5; i++) {
+    digitalWrite(LED_BUILTIN, HIGH);  // Turn the LED on
+    delay(100);                      // Wait for a 1/10 second
+    digitalWrite(LED_BUILTIN, LOW);   // Turn the LED off by making the voltage LOW
+    delay(100);                      // Wait for 1/10 second
+  }
+  // By the end of all four blinks, the code has been stuck here for 1 full second
+  }
+```
+
+In a delta time system, the code would instead look like this:
+
+``` c++
+void loop() {
+  currentMillis = millis(); // Store the current time to reference with "last activation" times
+
+  // If the LED has not completed its blinks, continue to blink
+  if (activeLED) {
+    ledBlink();
+  }
+  else { // Otherwise, turn it off
+    digitalWrite(ledPin, LOW);
+  }
+}
+
+int onScore(int goalID) {
+  // Resets and enables the operation of the speaker and LED
+  activeLED = 1;
+  numBlinks = 0;
+}
+
+int ledBlink() {
+  int timeSinceBlink = currentMillis - previousMillisLED; 
+  
+  // If a long time has passed, deactivate LED
+  if (numBlinks >= maxBlinks) {
+    activeLED = 0;
+    ledState = LOW;
+  }
+  
+  // If the button has been recently pushed, allow the LED to blink
+  if (activeLED) {
+    //Blink the LED according to the LED speed (higher combo = faster blinks)
+    if (timeSinceBlink >= blinkSpeed) { // When the current interval exceeds its duration, flip the state of the LED
+      previousMillisLED = currentMillis;
+      if (ledState == LOW) {
+        ledState = HIGH;
+      }
+      else {
+        ledState = LOW;
+        numBlinks++; // Switching the LED from on to off counts as one blink
+      }
+    }
+  }
+
+  digitalWrite(ledPin, ledState); // Output the updated state of the LED
+}
+```
+
+This code relies on three main globally declared tracking variables to work. The first is activeLED, which controls whether the code evaluating and controlling the LED should be run at all. The scoring system--among other responsibilities--sets activeLED to 1 (boolean true) whenever the ball passes through a goal. Once all blinks are complete, the function controlling LED operation sets activeLED to false, allowing the code to skip checking the state of the LED and save a small amount of computing power.
+
+The remaining variables, timeSinceBlink and previousMillisLED, work in tandem to make the LED blink. Any time the LED switches states, the current time is saved to timeSinceBlink. This is compared to the current time in every loop with the resulting value being stored in previousMillisLED. When previousMillisLED is larger than the duration of one half-blink, the state of the LED flips (which updates timeSinceBlink to be the now-current time).  
+
+The basic structure of this code (check current time, compare the current time when the last update occurred, change state if the difference is greater than the operating interval) is repeated for all other non-instantaneous systems in the machine. In effect, this removes every instance of a delay that would freeze the machine, allowing for simultaneous operation of every system. 
+
+The only system that does not use delta timing is the flippers, which never required the a delay to operate. Instead, the code controlling the flippers opts to pass the state of the side buttons directly through to the flippers' solenoids, a sleek and elegant solution that operates at instant speed.
+
+A simplified flowchart of our final code is shown below.
+
+**(To do: make a flowchart for the final code)**
+
+
 
 # Testing Description
 
