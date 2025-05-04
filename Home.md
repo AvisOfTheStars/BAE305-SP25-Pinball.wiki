@@ -78,7 +78,7 @@ The machine's structure features a durable and accurate steel base, precisely cu
 Our pinball machine was designed to be an open-source, modular system. The goal is to use affordable electrical components and integrate them with one main controller. In addition, we relied heavily on our team's fabrication skills to create a robust frame with custom 3d printed and painted parts.
 
 ### Frame and Construction
-The outer frame of the pinball machine was constructed using a water jet to cut steel sheets. These sections were then welded joined using TIG welding and finished with an angle grinder. The final frame provides a rigid body for mounting electronics, flippers, and obstacles.
+The outer frame of the pinball machine was constructed using 16ga Mild Steel sheeting. A water jet was used to accurately cut steel sheets that were designed and dimensioned using a combination of Shapr3D, a 3D modeling software, and Autocad. These sections were then welded via a scratch-start TIG welding process and finished with an angle grinder fitted with an abrasive flap/sanding disc. The final frame provides a rigid body for mounting electronics, flippers, and obstacles.
 
 ### Electronics
 The main microcontroller is an Arduino Nano. The nano is mounted to a terminal expansion board for ease of wiring and component testing. Our power is supplied by a 12V, 5A, DC power supply. The power is then regulated to 5V with a buck converters to power the Arduino, sensors, and sensitive electronics.
