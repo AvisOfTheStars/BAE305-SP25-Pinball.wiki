@@ -30,7 +30,7 @@ The machine's structure features a durable and accurate steel base, precisely cu
 | Piezo Buzzer                  | 1x       | $2.50           | [SparkFun](https://www.sparkfun.com/mini-speaker-pc-mount-12mm-2-048khz.html) |
 | PLA Filament Spool (1kg)      | 1x       | $19.99          | [Bambu Lab](https://us.store.bambulab.com/products/pla-basic-filament?variant=564681938135969792) |
 | PETG-HF Filament Spool (1kg)      | 1x       | $19.99          | [Bambu Lab](https://us.store.bambulab.com/products/petg-hf) |
-| 4'x 8'x 16ga A36 Mild Steel Sheet (~50% used)     | 1x       | $35          | [Castlen Steel] https://www.castlensteel.com/steel-sales/ |
+| 4'x 8'x 16ga A36 Mild Steel Sheet (~50% used)     | 1x       | $35          | [Castlen Steel](https://www.castlensteel.com/steel-sales/) |
 | **TOTAL**                     |          | **$135.67**       |                |
 
 
