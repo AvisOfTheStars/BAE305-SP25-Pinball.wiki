@@ -37,8 +37,8 @@ The machine's structure features a durable and accurate steel base, precisely cu
 ### Outer Frame
 * Steel Sheets
 * Spray paint
-* TIG wielding supplies
-* Angle grinder
+* Welder with TIG capability
+* Angle grinder, C-clamps, Hammer, Drill, Tape Measure, Speed square
 
 ### Main Board
 * 1x Arduino Nano, $2.76 ([Aliexpress](https://www.aliexpress.com/item/3256806880365712.html?spm=a2g0o.order_detail.order_detail_item.5.5037f19cWlZxUH))
