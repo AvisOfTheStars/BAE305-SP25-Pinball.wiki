@@ -96,6 +96,11 @@ Obstacles and the scoreboard housing were fabricated using a 3D printer with PLA
 
 ## Additional Resources
 
+### 3D Model
+Below is a link to the 3D model generated using Shapr3D software!
+
+[Pinball 3D Model](https://collaborate.shapr3d.com/v/s5tUmyA981-OB2NHkjXI-?intent=share)
+
 ### Full Wiring Schematic
 
 ![](https://github.com/AvisOfTheStars/BAE305-SP25-Pinball/blob/ed3d7ba0979aca78b3c80efc03306ad2f4c2cc1e/Full%20Wiring%20Schematic.png)
